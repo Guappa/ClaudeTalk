@@ -37,13 +37,13 @@
     "i18next": "^26.7.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@types/node": "^22.20.5",
-    "@vitest/coverage-v8": "^5.0.5",
-    "fast-check": "^4.10.2",
-    "jscpd": "^5.4.2",
-    "knip": "^6.38.0",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
+    "fast-check": "^4.11.0",
+    "jscpd": "^5.4.3",
+    "knip": "^6.49.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   }
 }
