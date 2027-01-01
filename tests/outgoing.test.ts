@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { SAME_CASES_EVERY_RUN } from "./helpers/properties.ts";
 import { recordingSink } from "./helpers/sinks.ts";
 import { fakeChannel as fakeDiscordChannel } from "./helpers/discord.ts";
