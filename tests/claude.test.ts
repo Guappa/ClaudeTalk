@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { ModelCatalog, type OpenModelSession } from "../src/claude/models.ts";
 import { SAME_CASES_EVERY_RUN } from "./helpers/properties.ts";
 import { usage, wait } from "./helpers/records.ts";
